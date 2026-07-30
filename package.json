@@ -22,7 +22,7 @@
 		"count": "find s -path '*/_archive' -prune -o -name '*.ts' -exec wc -l {} +"
 	},
 	"peerDependencies": {
-		"@e280/kv": "^0.2.0-7"
+		"@e280/kv": "0.2.0-8"
 	},
 	"dependencies": {
 		"@awasm/noble": "^0.1.4",
@@ -31,7 +31,7 @@
 	"devDependencies": {
 		"@e280/octo": "^0.1.4",
 		"@e280/science": "^0.1.11",
-		"@types/node": "^26.1.1",
+		"@types/node": "^26.1.2",
 		"typescript": "^7.0.2"
 	},
 	"keywords": [],
